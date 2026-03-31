@@ -20,10 +20,8 @@
     </div>
 
     <div class="project-links">
-      <strong>三开版本:</strong><a href="https://github.com/catuptoo/FlareDrive-R2" target="_blank"
+      <strong>感谢:</strong><a href="https://github.com/52op/FlareDrive-R2" target="_blank"
         rel="noopener noreferrer">FlareDrive-R2增强版</a>
-      <strong>感谢:</strong><a href="https://github.com/willow-god/FlareDrive-R2" target="_blank"
-        rel="noopener noreferrer">FlareDrive-R2</a>
       <strong>初始项目:</strong><a href="https://github.com/ljxi/Cloudflare-R2-oss" target="_blank"
         rel="noopener noreferrer">Cloudflare-R2-OSS</a>
     </div>
@@ -40,8 +38,8 @@ export default {
   name: "Footer",
   data() {
     return {
-      homeUrl: "https://www.baudu.com/",
-      blogUrl: "https://www.baidu.com/",
+      homeUrl: "#",
+      blogUrl: "#",
       githubUrl: "https://github.com/catuptoo",
       emailUrl: "c3fohwlwur@xiaox.eu.cc"
     };
